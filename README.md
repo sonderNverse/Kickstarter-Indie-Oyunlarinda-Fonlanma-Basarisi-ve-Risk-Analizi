@@ -99,3 +99,6 @@ Veri sızıntısını (Data Leakage) önlemek için ön işleme adımlarından �
 ## 🔗 Google Colab Analiz Bağlantısı ve Özet
 * **Google Colab Notebook:** [Analiz Defterini Aç](https://colab.research.google.com/drive/1R2xrXNEmRhAomDikI9tW33SDqKbvYZIv?usp=sharing)
 * **Analiz Özeti:** Kickstarter veri seti okunarak eksik değer kontrolleri, temel özet istatistikleri ve fonlanma durumu dağılım grafiği üretilmiş; veri sızıntısını önlemek amacıyla veri seti %80 eğitim ve %20 test kümelerine ayrılmıştır. Elde edilen özet çıktılar ve dağılım grafiği, sonraki modelleme adımları için temel referansı oluşturmaktadır.
+
+## Araçlar ve Yapay Zekâ Kullanımı
+Bu projenin veri analizi, makine öğrenmesi modellemesi ve Gradio arayüz geliştirme süreçlerinde Python (`pandas`, `scikit-learn`, `gradio`) kütüphaneleri kullanılmıştır. Kodlama ve dokümantasyon aşamalarında yapay zekâ araçlarından (LLM) yardım alınmıştır. Üretilen tüm kodlar ve model çıktıları ekip tarafından test edilip doğrulanmıştır.
