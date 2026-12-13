@@ -84,15 +84,15 @@ Projenin mimari yapısını, aktör etkileşimlerini ve veri işleme akışını
 
 ### 1. Kullanım Durumu (Use Case) Diyagramı
 Sistem sınırları içerisinde **Veri Analisti** aktörünün veri çekme, temizleme, eğitim/test bölme ve model eğitimi süreçleriyle etkileşimini gösterir.
-![Use Case Diyagramı] (docs/uml/use_case.png)
+![Use Case Diyagramı](docs/uml/use_case.png)
 
 ### 2. Sınıf (Class) Diyagramı
 Kickstarter veri seti varlıklarını (`Proje`, `Kampanya Dönemi`, `Model Metrikleri`) ve aralarındaki çokluk ilişkilerini tanımlar.
-![Class Diyagramı] (docs/uml/class_diagram.png)
+![Class Diyagramı](docs/uml/class_diagram.png)
 
 ### 3. Aktivite (Activity) Diyagramı
 Veri sızıntısını (Data Leakage) önlemek için ön işleme adımlarından önce `%80 eğitim / %20 test` bölünmesini uygulayan modelleme iş akışını gösterir.
-![Activity Diyagramı] (docs/uml/activity_diagram.png)
+![Activity Diyagramı](docs/uml/activity_diagram.png)
 
 ## 🔗 Google Colab Analiz Bağlantısı ve Özet
 * **Google Colab Notebook:** [Analiz Defterini Aç](https://colab.research.google.com/drive/1R2xrXNEmRhAomDikI9tW33SDqKbvYZIv?usp=sharing)
