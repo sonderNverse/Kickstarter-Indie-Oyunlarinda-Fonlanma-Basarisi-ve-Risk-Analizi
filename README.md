@@ -110,3 +110,26 @@ Bu projenin veri analizi, makine öğrenmesi modellemesi ve Gradio arayüz geli�
 * `LICENSE` — Kodların hangi koşullarla paylaşılabileceğini ve kullanılabileceğini belirleyen MIT lisans metni.
 * `notebooks/` — Proje geliştirme sürecine ait çalışma defterleri.
 * `outputs/` — Model performans metrikleri, Gradio arayüzü ve test çıktılarının görselleri.
+
+## Kullanılan Kütüphaneler ve Çalıştırma Adımları
+
+Bu projede Python dilinde şu kütüphaneler kullanılmıştır: `pandas`, `matplotlib`, `scikit-learn`, `gradio`, `pytest`.
+
+### Nasıl Çalıştırılır?
+1. Gerekli kütüphaneleri yükleyin:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. **Analiz ve Arayüz:** `analiz.ipynb` dosyasını Google Colab üzerinde açıp hücreleri yukarıdan aşağıya çalıştırın.
+3. **Testler:** Doğrulama testlerini çalıştırmak için terminalde şu komutu yazın:
+   ```bash
+   pytest -v
+   ```
+   
+## Örnek Çıktılar ve Final Bulguları
+
+* **Veri Sızıntısı Önlemi:** Kampanya tamamlandıktan sonra oluşan `pledged`, `usd_pledged_real` ve `backers` sütunları model eğitiminden çıkarılıp yalnızca kampanya başlangıcında bilinen özellikler (`main_category`, `usd_goal_real`, `sure_gun`, `gunluk_butce`) kullanılmıştır.
+* **Model Performansı:** Karşılaştırılan modeller (*Logistic Regression*, *Random Forest*, *Gradient Boosting*) arasında en yüksek başarıyı **%72,39 doğruluk (Accuracy)** ve **%77,85 F1-Score** ile **Gradient Boosting** algoritması sağlamıştır.
+* **Gradio Web Arayüzü:** Kullanıcıların oyun kategorisi, hedef bütçe ($) ve kampanya süresi (gün) girerek 1 saniyenin altında (`~0.026 sn`) başarı olasılığı ve risk analizi alabildiği etkileşimli arayüz tamamlanmıştır.
+* **Test Sonuçları (`Pytest`):** Birim (`test_birim_gunluk_butce`), sınır değer (`test_birim_sinir_degerler`), entegrasyon (`test_entegrasyon_model_tahmini`), kara kutu süre sınırları (`test_kara_kutu_sure_sinirlari`) ve sistem performans hızı (`test_sistem_performans_hizi`) testlerinden oluşan **5 test senaryosu** çalıştırılmış ve tamamı başarıyla geçmiştir (`5 passed`).
+
