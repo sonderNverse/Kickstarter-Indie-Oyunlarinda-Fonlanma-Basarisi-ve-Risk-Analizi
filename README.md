@@ -100,3 +100,13 @@ Veri sızıntısını (Data Leakage) önlemek için ön işleme adımlarından �
 
 ## Araçlar ve Yapay Zekâ Kullanımı
 Bu projenin veri analizi, makine öğrenmesi modellemesi ve Gradio arayüz geliştirme süreçlerinde Python (`pandas`, `scikit-learn`, `gradio`) kütüphaneleri kullanılmıştır. Kodlama ve dokümantasyon aşamalarında yapay zekâ araçlarından (LLM) yardım alınmıştır. Üretilen tüm kodlar ve model çıktıları ekip tarafından test edilip doğrulanmıştır.
+
+## 📁 Proje Klasör Yapısı
+
+* `analiz.ipynb` — Veri temizleme, model eğitimi, Gradio arayüzü ve testlerin yer aldığı ana çalışma defteri.
+* `tests/test_kickstarter.py` — Birim, sınır değer, hata kontrolü, entegrasyon ve performans testlerini içeren `Pytest` dosyası.
+* `requirements.txt` — Projede kullanılan Python kütüphaneleri.
+* `docs/` — Proje dokümantasyonu ve sistem tasarım diyagramları.
+* `LICENSE` — Kodların hangi koşullarla paylaşılabileceğini ve kullanılabileceğini belirleyen MIT lisans metni.
+* `notebooks/` — Proje geliştirme sürecine ait çalışma defterleri.
+* `outputs/` — Model performans metrikleri, Gradio arayüzü ve test çıktılarının görselleri.
